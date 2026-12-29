@@ -1,0 +1,1010 @@
+[
+  {
+    "id": 1,
+    "spec": "识人",
+    "camp": "正道",
+    "name": "观星仙子",
+    "resource": "内力",
+    "initial": 0,
+    "cap": 3,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "夜观天象",
+        "category": "识人",
+        "cost": "0",
+        "description": "选择连续3名侠士 获知其中是否有魔教中人"
+      },
+      {
+        "name": "知邪察逆",
+        "category": "识人",
+        "cost": "2",
+        "description": "选择连续3名侠士 获知其中魔教中人的数量"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "spec": "识人",
+    "camp": "正道",
+    "name": "神算仙翁",
+    "resource": "真元",
+    "initial": 4,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "夜观天象",
+        "category": "识人",
+        "cost": "0",
+        "description": "选择连续3名侠士 获知其中是否有魔教中人"
+      },
+      {
+        "name": "窥测天机",
+        "category": "识人",
+        "cost": "3",
+        "description": "指定一名侠士，获知其真实立场(正道或魔教)"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "spec": "识人",
+    "camp": "正道",
+    "name": "缉邪判官",
+    "resource": "战意",
+    "initial": 1,
+    "cap": 4,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "破邪怒吼",
+        "category": "识人",
+        "cost": "0",
+        "description": "选择连续3名侠士 如果其中有魔教中人 则获得一点战意"
+      },
+      {
+        "name": "铁面审判",
+        "category": "识人",
+        "cost": "3",
+        "description": "指定一名侠士，获知其真实立场(正道或魔教)"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "spec": "识人",
+    "camp": "正道",
+    "name": "风水先生",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "共鸣感知",
+        "category": "识人",
+        "cost": "0",
+        "description": "选择两名相邻侠士 获知他们是否同属一方(同为正道或同为魔教) 不能选择自己"
+      },
+      {
+        "name": "明辨阴阳",
+        "category": "识人",
+        "cost": "0",
+        "description": "选择连续3名侠士 获知其中魔教中人数量是奇数还是偶数。"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "spec": "识人",
+    "camp": "正道",
+    "name": "追风神捕",
+    "resource": "内力",
+    "initial": 0,
+    "cap": 3,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "量步寻踪",
+        "category": "识人",
+        "cost": "0",
+        "description": "指定一名侠士，获知其距离最近的魔教中人之一(除他自己)相隔多少座次。"
+      },
+      {
+        "name": "辨向追凶",
+        "category": "识人",
+        "cost": "2",
+        "description": "指定一名侠士，获知距离其最近的魔教中人之一(除他自己)位于哪个方向。"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "spec": "识人",
+    "camp": "正道",
+    "name": "论道辩客",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "论道执令",
+        "category": "识人",
+        "cost": "0",
+        "description": "指定除自己外一名侠士，获知其与本轮执令使是否同属一方。"
+      },
+      {
+        "name": "论道神医",
+        "category": "识人",
+        "cost": "0",
+        "description": "指定除自己外一名侠士，获知其与本轮神医是否同属一方。"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "spec": "验药",
+    "camp": "正道",
+    "name": "银针医女",
+    "resource": "真元",
+    "initial": 3,
+    "cap": 4,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "望闻问切",
+        "category": "验药",
+        "cost": "0",
+        "description": "指定一名侠士 获知其药囊中最终解药的数量。"
+      },
+      {
+        "name": "银针探毒",
+        "category": "验药",
+        "cost": "2",
+        "description": "获知执令使本轮药囊中的最终药丸。"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "spec": "验药",
+    "camp": "正道",
+    "name": "杏林郎中",
+    "resource": "内力",
+    "initial": 0,
+    "cap": 3,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "望闻问切",
+        "category": "验药",
+        "cost": "0",
+        "description": "指定一名侠士 获知其药囊中最终解药的数量。"
+      },
+      {
+        "name": "查遗补漏",
+        "category": "验药",
+        "cost": "2",
+        "description": "查看本轮执令使没选择的药(如有)。"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "spec": "验药",
+    "camp": "正道",
+    "name": "药王传人",
+    "resource": "内力",
+    "initial": 1,
+    "cap": 4,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "悬丝诊脉",
+        "category": "验药",
+        "cost": "0",
+        "description": "指定一位侠士 如果该侠士出任执令使且神医举荐通过则查看该侠士药囊中的最终药丸。"
+      },
+      {
+        "name": "银针探毒",
+        "category": "验药",
+        "cost": "3",
+        "description": "查看本轮执令使药囊中的最终药丸。"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "spec": "验药",
+    "camp": "正道",
+    "name": "百晓书生",
+    "resource": "战意",
+    "initial": 1,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "江中探底",
+        "category": "验药",
+        "cost": "0",
+        "description": "指定一名侠士 其药囊中解药数量如果大于1则获得1点战意"
+      },
+      {
+        "name": "怒揭底方",
+        "category": "验药",
+        "cost": "2",
+        "description": "查看神医没选择的药(如有)。"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "spec": "验药",
+    "camp": "正道",
+    "name": "赌坊掌柜",
+    "resource": "战意",
+    "initial": 2,
+    "cap": 8,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "开盘押宝",
+        "category": "验药",
+        "cost": "1",
+        "description": "猜测本轮执令使弃掉的药是解药还是毒药 猜对则获得3点战意 (友情提示:猜毒药猜对的概率更高 战意花光了可就没招式可用咯)"
+      },
+      {
+        "name": "怒揭底方",
+        "category": "验药",
+        "cost": "3",
+        "description": "查看神医没选择的药(如有)。"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "spec": "下毒",
+    "camp": "魔教",
+    "name": "影门邪手",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "偷梁换柱",
+        "category": "药囊下毒",
+        "cost": "0",
+        "description": "指定一名侠士 将其药囊中的一枚解药(如有)暂时换成毒药"
+      },
+      {
+        "name": "投毒入库",
+        "category": "药库下毒",
+        "cost": "0",
+        "description": "向药库中永久增加2枚毒药"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "spec": "下毒",
+    "camp": "魔教",
+    "name": "西域妖僧",
+    "resource": "战意",
+    "initial": 1,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "鱼目混珠",
+        "category": "药囊下毒",
+        "cost": "0",
+        "description": "指定一名侠士 如果其药囊中解药数量大于1 则把一枚解药暂时换成毒药 否则获得1点战意"
+      },
+      {
+        "name": "妖心祸乱",
+        "category": "执令使药囊下毒",
+        "cost": "3",
+        "description": "本轮神医举荐通过后 将执令使药囊中的一枚解药(如有)暂时换成毒药"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "spec": "下毒",
+    "camp": "魔教",
+    "name": "乱心魔君",
+    "resource": "内力",
+    "initial": 0,
+    "cap": 3,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "偷天换日",
+        "category": "执令使药囊下毒",
+        "cost": "0",
+        "description": "指定一名侠士 本轮神医举荐通过后 运功者与该侠士交换药囊"
+      },
+      {
+        "name": "移花接木",
+        "category": "执令使药囊下毒",
+        "cost": "2",
+        "description": "本轮神医举荐通过后 从药库再随机取三枚药取代执令使的药囊 原药囊丹药回到药库"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "spec": "下毒",
+    "camp": "魔教",
+    "name": "暗巷匪首",
+    "resource": "真元",
+    "initial": 4,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "偷梁换柱",
+        "category": "药囊下毒",
+        "cost": "0",
+        "description": "指定一名侠士 将其药囊中的一枚解药(如有)暂时换成毒药"
+      },
+      {
+        "name": "乌合之众",
+        "category": "执令使药囊下毒",
+        "cost": "3",
+        "description": "选择连续3名侠士 如果其中某位出任执令使且神医举荐通过则将其药囊中的一枚解药(如有)暂时换成毒药"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "spec": "下毒",
+    "camp": "魔教",
+    "name": "妙手神偷",
+    "resource": "内力",
+    "initial": 0,
+    "cap": 4,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "顺手牵羊",
+        "category": "药囊下毒",
+        "cost": "0",
+        "description": "选择连续3名侠士 取药后随机将他们每人药囊中的一枚药丢回药库"
+      },
+      {
+        "name": "妙手空空",
+        "category": "执令使药囊下毒",
+        "cost": "3",
+        "description": "本轮神医举荐通过后 随机将执令使药囊中的一枚药丢回药库"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "spec": "下毒",
+    "camp": "魔教",
+    "name": "炼毒宗师",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "移丹淬毒",
+        "category": "药囊下毒",
+        "cost": "0",
+        "description": "指定一名侠士 取药后随机将其药囊中的一枚药丢回药库并从药库再取一枚药 如果这枚新取的药是毒药则获得1点战意"
+      },
+      {
+        "name": "万毒归宗",
+        "category": "药库下毒",
+        "cost": "全部",
+        "description": "耗尽全部战意 每耗一点战意向药库中永久增加3枚毒药"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "spec": "施药",
+    "camp": "正道",
+    "name": "少林护法",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "少林铜人",
+        "category": "药囊施药",
+        "cost": "0",
+        "description": "指定一名侠士 保护其药囊不受非施药类的改动 如果其没有受到此类影响 获得1点战意。"
+      },
+      {
+        "name": "金钟护体",
+        "category": "执令使药囊施药",
+        "cost": "2",
+        "description": "本轮神医举荐通过后 保护执令使的药囊不再受非施药类的改动 "
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "spec": "施药",
+    "camp": "正道",
+    "name": "药谷医仙",
+    "resource": "真元",
+    "initial": 4,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "金莲生华",
+        "category": "药囊施药",
+        "cost": "0",
+        "description": "指定一名侠士 向其药囊中暂添一枚解药。"
+      },
+      {
+        "name": "妙手回春",
+        "category": "执令使药囊施药",
+        "cost": "3",
+        "description": "本轮神医举荐通过后 将执令使药囊中的一枚毒药(如有)暂时换成解药"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "spec": "施药",
+    "camp": "正道",
+    "name": "西域高僧",
+    "resource": "内力",
+    "initial": 0,
+    "cap": 3,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "金莲生华",
+        "category": "药囊施药",
+        "cost": "0",
+        "description": "指定一名侠士 向其药囊中暂添一枚解药。"
+      },
+      {
+        "name": "普渡众生",
+        "category": "药库施药",
+        "cost": "3",
+        "description": "把药库中3枚毒药永久换成解药"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "spec": "施药",
+    "camp": "正道",
+    "name": "百花谷主",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "手有余香",
+        "category": "药囊施药",
+        "cost": "0",
+        "description": "指定一名侠士 该侠士额外取一枚药 如果这枚药是毒药则获得1点战意"
+      },
+      {
+        "name": "妙手回春",
+        "category": "执令使药囊施药",
+        "cost": "2",
+        "description": "本轮神医举荐通过后 将执令使药囊中的一枚毒药(如有)暂时换成解药"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "spec": "施药",
+    "camp": "正道",
+    "name": "游方郎中",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "对症下药",
+        "category": "药囊施药",
+        "cost": "0",
+        "description": "指定一名侠士 将其药囊中的一枚毒药(如有)暂时换成解药"
+      },
+      {
+        "name": "广施汤剂",
+        "category": "药库施药",
+        "cost": "0",
+        "description": "在药库中暂添2枚解药"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "spec": "施药",
+    "camp": "正道",
+    "name": "峨眉仙子",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "玉女送莲",
+        "category": "药囊施药",
+        "cost": "0",
+        "description": "指定一名侠士 向其药囊中暂添一枚解药 如果该侠士本轮被举荐为神医则获得1点战意"
+      },
+      {
+        "name": "慈航普渡",
+        "category": "药库施药",
+        "cost": "全部",
+        "description": "耗尽全部战意 每耗一点战意把药库中3枚毒药永久换成解药"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "拥戴幕僚",
+    "resource": "内力",
+    "initial": 1,
+    "cap": 4,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "摇旗呐喊",
+        "category": "纵横",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮每次被举荐为神医 则该次举荐额外获得1张赞同票"
+      },
+      {
+        "name": "一言九鼎",
+        "category": "纵横",
+        "cost": "3",
+        "description": "指定一名侠士 其本轮每次被举荐为神医 则该次举荐无需表决直接通过 与“断然驳回”同时同目标使用则相互抵消 表决正常结算"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "反骨门客",
+    "resource": "内力",
+    "initial": 1,
+    "cap": 4,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "暗中使绊",
+        "category": "纵横",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮每次被举荐为神医 则该次举荐额外获得1张反对票"
+      },
+      {
+        "name": "断然驳回",
+        "category": "纵横",
+        "cost": "3",
+        "description": "指定一名侠士 其本轮每次被举荐为神医 则该次举荐无需表决直接被否决 与“一言九鼎”同时同目标使用则相互抵消 表决正常结算"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "合纵幕僚",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "力主拥令",
+        "category": "纵横",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮每次作为执令使的举荐额外获得2张赞同票"
+      },
+      {
+        "name": "力主倒令",
+        "category": "纵横",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮每次作为执令使的举荐额外获得2张反对票"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "连横策士",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "力主荐选",
+        "category": "纵横",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮每次被举荐为神医将额外获得2张赞同票"
+      },
+      {
+        "name": "力主阻选",
+        "category": "纵横",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮每次被举荐为神医将额外获得2张反对票"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "逆转星君",
+    "resource": "战意",
+    "initial": 1,
+    "cap": 1,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "千钧一发",
+        "category": "纵横",
+        "cost": "0",
+        "description": "如果本轮内每次举荐表决结算之前(所有其他影响票数的招式生效后)的票数是刚好通过或刚好被否决，则侠士自己投出的票数翻倍。每次使用该招式获得1点战意"
+      },
+      {
+        "name": "斗转星移",
+        "category": "纵横",
+        "cost": "1",
+        "description": "指定一名侠士 将其本轮的每次投票的结果反转"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "讨逆法王",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 10,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "遇逆愈勇",
+        "category": "纵横",
+        "cost": "0",
+        "description": "被动心法:表决票数统计完成后结果中每有一张反对票 都获得1点战意"
+      },
+      {
+        "name": "独断专行",
+        "category": "纵横",
+        "cost": "6",
+        "description": "本轮自己的前两次投票结果(被招式修改后的)直接成为当次表决的结果"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "spec": "纵横",
+    "camp": "双方",
+    "name": "离间儒生",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "渔翁得利",
+        "category": "纵横",
+        "cost": "0",
+        "description": "被动心法:任何时候每有一次举荐被否决则获得1点战意"
+      },
+      {
+        "name": "一呼百应",
+        "category": "纵横",
+        "cost": "2",
+        "description": "本轮自己的每次投票都算做投出2票"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "spec": "点穴",
+    "camp": "双方",
+    "name": "段氏子弟",
+    "resource": "真元",
+    "initial": 5,
+    "cap": 7,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "一阳指法",
+        "category": "点穴",
+        "cost": "2",
+        "description": "指定一名侠士 其本轮如果使用了无需耗功的主动招式则无效 如果没使用无需耗功的主动招式 则回合结束时使用者获得2点真元"
+      },
+      {
+        "name": "六脉神剑",
+        "category": "点穴",
+        "cost": "4",
+        "description": "指定一名侠士 其本轮使用的所有主动被动招式无效 但也不耗功"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "spec": "点穴",
+    "camp": "双方",
+    "name": "太极宗师",
+    "resource": "内力",
+    "initial": 1,
+    "cap": 4,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "借力打力",
+        "category": "点穴",
+        "cost": "0",
+        "description": "被动心法:本轮如果被其他侠士的任意主动招式作为目标(或目标之一) 则本轮结束时使用者额外获得1点内力"
+      },
+      {
+        "name": "八卦游龙",
+        "category": "点穴",
+        "cost": "3",
+        "description": "指定一名侠士 其本轮所有无需耗功的主动招式无效"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "spec": "点穴",
+    "camp": "魔教",
+    "name": "千面郎君",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "千面幻形",
+        "category": "点穴",
+        "cost": "0",
+        "description": "指定一名侠士 其识人类招式本轮无效 但也不耗功"
+      },
+      {
+        "name": "水月镜花",
+        "category": "点穴",
+        "cost": "0",
+        "description": "指定一名侠士 其验药类招式本轮无效 但也不耗功"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "spec": "点穴",
+    "camp": "双方",
+    "name": "影宗死士",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "杀意感知",
+        "category": "点穴",
+        "cost": "0",
+        "description": "指定一名侠士 其本轮如果使用了无需耗功的主动招式则使用者获得一点战意"
+      },
+      {
+        "name": "化功无形",
+        "category": "点穴",
+        "cost": "2",
+        "description": "指定一名侠士 其本轮所有耗功的招式无效 但也不耗功"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "spec": "散功",
+    "camp": "双方",
+    "name": "伏功坛主",
+    "resource": "真元",
+    "initial": 4,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "瘀筋滞脉",
+        "category": "散功",
+        "cost": "2",
+        "description": "指定一名侠士 该侠士本轮取消获得自然恢复的和招式带来的(如果有)功力累积"
+      },
+      {
+        "name": "封筋锁脉",
+        "category": "散功",
+        "cost": "4",
+        "description": "选择连续3名侠士 使他们本轮取消获得自然恢复的和招式带来的(如果有)功力累积"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "spec": "散功",
+    "camp": "双方",
+    "name": "逍遥门生",
+    "resource": "战意",
+    "initial": 1,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "吸星大法",
+        "category": "散功",
+        "cost": "0",
+        "description": "指定一名侠士 如果该侠士本招式结算时拥有至少2点功力 则使其失去1点功力 同时使用者获得1点战意"
+      },
+      {
+        "name": "北冥神功",
+        "category": "散功",
+        "cost": "2",
+        "description": "指定一名侠士 如果该侠士本招式结算时拥有至少2点功力 则使其失去2点功力 同时使用者获得2点战意"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "spec": "散功",
+    "camp": "双方",
+    "name": "乾坤道人",
+    "resource": "内力",
+    "initial": 1,
+    "cap": 5,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "借力蓄势",
+        "category": "散功",
+        "cost": "0",
+        "description": "指定一名侠士 如果该侠士本轮使用了无需耗功的主动招式 则使用者在本轮结束时额外获得1点内力"
+      },
+      {
+        "name": "道阻且长",
+        "category": "点穴",
+        "cost": "3",
+        "description": "指定一名侠士 使其本轮所有耗功的招式额外耗1点功力 若其功力不足 则该招式无效且不耗功"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "spec": "散功",
+    "camp": "双方",
+    "name": "传功长老",
+    "resource": "内力",
+    "initial": 1,
+    "cap": 5,
+    "regen": 1,
+    "skills": [
+      {
+        "name": "倾力传功",
+        "category": "散功",
+        "cost": "0",
+        "description": "指定一名侠士(不包含自己) 该侠士本轮结束时额外获得一点功力 如果超过上限(包括对两式型人物使用)则使用者在本轮结束时额外获得1点内力"
+      },
+      {
+        "name": "返本归元",
+        "category": "散功",
+        "cost": "2",
+        "description": "指定一名侠士 在本轮结果公布前使其功力恢复至本轮开始时的数量"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "spec": "散功",
+    "camp": "双方",
+    "name": "调息宗师",
+    "resource": "真元",
+    "initial": 4,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "百川归海",
+        "category": "散功",
+        "cost": "0",
+        "description": "指定两名侠士(可包含自己) 如果两人拥有相同类型的功力 则平分他们的功力(余数功力分给原本功力多的人)"
+      },
+      {
+        "name": "逆转经脉",
+        "category": "散功",
+        "cost": "3",
+        "description": "指定一名侠士 在本轮结果公布前使其本轮功力反向变化(消耗变获得 获得变消耗) 但不能使其超过上限或低于0"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "spec": "散功",
+    "camp": "双方",
+    "name": "气脉真人",
+    "resource": "两式",
+    "initial": 0,
+    "cap": 0,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "瘀筋滞脉",
+        "category": "散功",
+        "cost": "0",
+        "description": "指定一名侠士 该侠士本轮取消得自然恢复的和招式带来的(如果有)功力累积"
+      },
+      {
+        "name": "气贯长虹",
+        "category": "散功",
+        "cost": "0",
+        "description": "指定一名侠士 该侠士本轮获得自然恢复的和招式带来的(如果有)功力累积翻倍"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "spec": "举荐",
+    "camp": "双方",
+    "name": "引荐师爷",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "慧眼识珠",
+        "category": "举荐",
+        "cost": "0",
+        "description": "指定一名侠士 本轮其每被举荐为神医一次则使用者获得1点战意"
+      },
+      {
+        "name": "三贤举荐",
+        "category": "限制举荐",
+        "cost": "3",
+        "description": "指定3名侠士 本轮执令使只能从这3名侠士中举荐神医。"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "spec": "举荐",
+    "camp": "双方",
+    "name": "鬼手军师",
+    "resource": "战意",
+    "initial": 0,
+    "cap": 5,
+    "regen": 0,
+    "skills": [
+      {
+        "name": "慧眼识珠",
+        "category": "举荐",
+        "cost": "0",
+        "description": "指定一名侠士 本轮其每被举荐为神医一次则使用者获得1点战意"
+      },
+      {
+        "name": "李代桃僵",
+        "category": "举荐",
+        "cost": "3",
+        "description": "指定2名侠士(可包含自己 但不能为上一轮神医) 如果本轮执令使举荐其中一人为神医 则必须改荐另一人 如果另一人为当前执令使 则技能暂时不生效"
+      }
+    ]
+  }
+]
